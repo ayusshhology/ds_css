@@ -1,0 +1,44 @@
+
+.container {
+    width: 95%;
+    height: 100px;
+    border: 1px solid black;
+    padding: 4px;
+}
+
+.header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 8px;
+}
+
+.header p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.header span {
+    display: inline;
+    color: red;
+}
+
+.first-menu a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 5px;
+    margin: 3px 2px;
+    font-size: 10px;
+}
+
+.second-menu a {
+    float: left;
+    background-color: lightgreen;
+    padding: 5px;
+    margin: 2px;
+    font-size: 10px;
+}
+
+.clear {
+    clear: both;
+}
